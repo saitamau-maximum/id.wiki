@@ -17,7 +17,8 @@ OAuth で認証して Access Token を得たら、ここの API を使えるよ�
 
 Access Token に紐づくユーザーの基本情報を取得します。
 
-Scopes Needed: `read:basic_info`
+Scopes Needed:
+- `read:basic_info`
 
 Returns:
 ```ts
