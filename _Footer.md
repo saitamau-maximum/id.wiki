@@ -1,1 +1,0 @@
-(c) Maximum, the Programming Circle at Saitama University.
