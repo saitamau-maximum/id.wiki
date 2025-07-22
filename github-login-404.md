@@ -6,7 +6,7 @@
 
 ## 対処法
 
-1. まず再度招待が必要になりそうなので、 Discord とかで Admin に連絡してください
+1. まず、再度 GitHub への招待が必要になりそうなので、 Discord で Admin (名前が黄色い人) に連絡してください
 2. Admin に招待してもらったら、 7 日以内に Maximum の Organization ページを見てください: <https://github.com/saitamau-maximum>
 3. You are invited 的なメッセージが表示されていると思うので、 Join してください
 
