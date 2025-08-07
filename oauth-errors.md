@@ -1,6 +1,6 @@
 # OAuth で出るエラーについて
 
-## Authorize から
+## Authorization Endpoint
 
 > [!NOTE]
 > Bad Request 系のエラーは OAuth Client 側にリダイレクトされません。
@@ -87,3 +87,6 @@ Resource Owner が認可しなかったことを表しています。
 
 サーバーエラーが発生したみたいです。
 再度試してください。
+
+## Access Token Endpoint
+
