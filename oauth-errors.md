@@ -78,3 +78,12 @@ OAuth アプリ管理画面で、 scope の設定を更新してください。
 
 ほぼ起きないはずですが、 (IdP で設定されている) かつ (`scope` で定義されている) ようなものが存在しないことを表します。
 クエリパラメータや IdP システム上での scope 設定を見直してください。
+
+### access_denied: The user denied the request
+
+Resource Owner が認可しなかったことを表しています。
+
+### server_error
+
+サーバーエラーが発生したみたいです。
+再度試してください。
