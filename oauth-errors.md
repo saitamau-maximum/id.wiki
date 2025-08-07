@@ -1,10 +1,12 @@
 # OAuth で出るエラーについて
 
-## Bad Request
+## Authorize 宛て
 
 > [!NOTE]
-> このエラーは OAuth Client 側にリダイレクトされません。
+> Bad Request 系のエラーは OAuth Client 側にリダイレクトされません。
 > OAuth Resource Owner (OAuth で「同意する」「拒否する」を選ぶユーザー) 側でこのエラーが表示されます。
+>
+> それ以外のエラーは、クエリパラメータで指定 または IdP システムに登録 された redirect_uri に対して、クエリパラメータに `error`, `error_description`, `error_uri`, `state` が付与されてリダイレクトされます。
 
 ### Bad Request: invalid client_id
 
@@ -47,11 +49,6 @@ IdP システム上での URI に登録されているか確認してくださ�
 
 クエリパラメータで指定されている `state` が複数存在しているようです。
 クエリパラメータを確認してください。
-
-## Client に差し戻されるタイプのエラー
-
-> [!NOTE]
-> このタイプのエラーが生じた場合、クエリパラメータで指定 または IdP システムに登録 された redirect_uri に対して、クエリパラメータに `error`, `error_description`, `error_uri`, `state` が付与されてリダイレクトされます。
 
 ### invalid_request: response_type required
 
