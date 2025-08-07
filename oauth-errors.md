@@ -1,6 +1,6 @@
 # OAuth で出るエラーについて
 
-## Authorize 宛て
+## Authorize から
 
 > [!NOTE]
 > Bad Request 系のエラーは OAuth Client 側にリダイレクトされません。
