@@ -21,11 +21,6 @@ eyJrdHkiOiJFQyIsImtleV9vcHMiOlsidmVyaWZ5Il0sImV4dCI6dHJ1ZSwiY3J2IjoiUC01MjEiLCJ4
 
 `*****4878cfc6`
 
-### `DISCORD_INVITATION_URL`
-
-`https://discord.com`
-(Preview には招待 URL を設定していません)
-
 ## Production
 
 ### `PRIVKEY_FOR_OAUTH`
@@ -43,7 +38,3 @@ eyJrdHkiOiJFQyIsImtleV9vcHMiOlsidmVyaWZ5Il0sImV4dCI6dHJ1ZSwiY3J2IjoiUC01MjEiLCJ4
 ### `GITHUB_OAUTH_SECRET`
 
 `*****d68c2227`
-
-### `DISCORD_INVITATION_URL`
-
-Server Settings -> Invites -> (Sor4chi 作成の #必読 への招待)
