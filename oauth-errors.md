@@ -83,6 +83,54 @@ OAuth アプリ管理画面で、 scope の設定を更新してください。
 ほぼ起きないはずですが、 (IdP で設定されている) かつ (`scope` で定義されている) ようなものが存在しないことを表します。
 クエリパラメータや IdP システム上での scope 設定を見直してください。
 
+### OpenID Connect 関連のエラー
+
+#### invalid_request: invalid nonce
+
+`nonce` が string じゃないみたいです。
+そんなことありますか？
+
+#### invalid_request: invalid prompt
+
+`prompt` は `none`, `login`, `consent`, `select_account` のみ対応しています。
+
+#### invalid_request: invalid max_age
+
+`max_age` が整数値ではないようです。
+最終認証時刻からの秒数を指定しましょう。
+
+#### invalid_request: invalid response_mode
+
+`response_mode` は `query`, `fragment` のみ対応しています。
+
+#### invalid_request: response_mode='fragment' is not allowed when response_type='code'
+
+そのまんまです。
+
+#### invalid_request: redirect_uri required for OpenID Connect Implicit Flow
+
+そのまんまです。
+仕様で定められているので従ってください。
+
+#### invalid_request: redirect_uri not registered for OpenID Connect Implicit Flow
+
+そのまんまです。
+仕様で定められているので従ってください。
+
+#### invalid_request: redirect_uri must be https for OpenID Connect Implicit Flow
+
+そのまんまです。
+仕様で定められているので従ってください。
+
+#### interaction_required: End-User must consent to use OpenID Connect
+
+`prompt=none` にしている場合に起こります。
+未対応なので別の値を指定してください。
+
+#### request_not_supported: request parameter is not supported
+
+はい
+
 ### 「同意する」「拒否する」を選んだ後に出るエラー
 
 #### Bad Request: invalid auth_token
