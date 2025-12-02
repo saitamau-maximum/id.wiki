@@ -19,7 +19,7 @@ eyJrdHkiOiJFQyIsImtleV9vcHMiOlsidmVyaWZ5Il0sImV4dCI6dHJ1ZSwiY3J2IjoiUC01MjEiLCJ4
 
 ### `GITHUB_OAUTH_SECRET`
 
-`*****4878cfc6`
+`*****f608dd4f`
 
 ## Production
 
@@ -37,4 +37,4 @@ eyJrdHkiOiJFQyIsImtleV9vcHMiOlsidmVyaWZ5Il0sImV4dCI6dHJ1ZSwiY3J2IjoiUC01MjEiLCJ4
 
 ### `GITHUB_OAUTH_SECRET`
 
-`*****d68c2227`
+`*****51bbaf9b`
